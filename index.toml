@@ -105,6 +105,11 @@ hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "8929cbf47182fd771d08dce08d2fb7ea9bf372226e56b90486afc700f89f8a16"
+metafile = true
+
+[[files]]
 file = "mods/configurable.pw.toml"
 hash = "5330a822398aa8ac775ae82e0bd1b48759f07212c9fb0a9778d2626b6a36c9ff"
 metafile = true
@@ -372,6 +377,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-aircraft.pw.toml"
 hash = "b6d982f9208fd33ddfb0b3b0e03515d067b8dc2dbd2488676d8806fb51b4be7e"
+metafile = true
+
+[[files]]
+file = "mods/inventory-totem.pw.toml"
+hash = "f8713670b2b3cf4f8b08817e8ab862735064ad6b6dc5f45cc5502dd63afb81ac"
 metafile = true
 
 [[files]]
