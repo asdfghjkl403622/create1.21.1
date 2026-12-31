@@ -15,6 +15,11 @@ hash = "487344fb90cd5c294e8b6e8922ce7cfd436d78b1b8880b5029046aa419d5d277"
 metafile = true
 
 [[files]]
+file = "mods/almostunified.pw.toml"
+hash = "3fd61ad58b5caa764fdfa5e6cbfbbd03d121b508dbc6158d36115cd77777e673"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
