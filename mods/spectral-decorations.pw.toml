@@ -1,0 +1,13 @@
+name = "Spectral Decorations"
+filename = "SpectralDecorations-1.12.0-1.21.1-neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OtSTiI0D/versions/yjDBtCL5/SpectralDecorations-1.12.0-1.21.1-neo.jar"
+hash-format = "sha512"
+hash = "32110c795661080bcdbaf50813dd37139525d2b77ea7e81dc6bc34f917e95f70fef10133851570d01fe1a0df386f234f21f2167d27e15cdc2a22447f11e908dc"
+
+[update]
+[update.modrinth]
+mod-id = "OtSTiI0D"
+version = "yjDBtCL5"

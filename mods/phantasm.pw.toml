@@ -1,0 +1,13 @@
+name = "End's Phantasm"
+filename = "phantasm-neoforge-1.21.1-1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "225a13024e83cb1fa9b6a4f0b5abf8909360d046"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10597584
+project-id = 565254

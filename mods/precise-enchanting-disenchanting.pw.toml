@@ -1,0 +1,13 @@
+name = "Precise Enchanting & Disenchanting"
+filename = "precise-enchanting-1.0.0-mc1.21-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "441183bac243f3d1803e84eecf921bc643e8243d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9613664
+project-id = 1805216

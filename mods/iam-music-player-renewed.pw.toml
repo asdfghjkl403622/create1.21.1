@@ -1,0 +1,13 @@
+name = "Iam Music Player Renewed"
+filename = "neoforge-3.24.4-1.21.1-alpha1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1XSEiZPP/versions/jmzbC5Gd/neoforge-3.24.4-1.21.1-alpha1.jar"
+hash-format = "sha512"
+hash = "e2679c9583c6a5aeadba4407976dde69ccd604a8f042dcf0b2c048592c46707c9e0ff425599ff5c887aa55654da7cbd3f4c607f8aa968af657d392efb9ce0ec5"
+
+[update]
+[update.modrinth]
+mod-id = "1XSEiZPP"
+version = "jmzbC5Gd"

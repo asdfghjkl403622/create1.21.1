@@ -1,0 +1,13 @@
+name = "Beltborne Lanterns"
+filename = "beltborne_lanterns-1.2.7-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7a8521c556b920107283886312fff2cb8f275777"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9538850
+project-id = 1337474
