@@ -530,11 +530,6 @@ hash = "e654daa4fd477318e947ab15c921a27123f5350dff00ee2ee8b65e6af0ca7d88"
 metafile = true
 
 [[files]]
-file = "mods/more-overlays-updated.pw.toml"
-hash = "c315824dfe979035e9943c2d6c051cb865e5501c8e48ac96860289a8fb81a28d"
-metafile = true
-
-[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "e484cc8f8f03940addbb053b09e9efd2804785d95240719b81393942eb3883d3"
 metafile = true
