@@ -655,6 +655,11 @@ hash = "55feab53b081fecec3f38be54fcbd3a772fd0722862df3fe7a3e0d49408808f6"
 metafile = true
 
 [[files]]
+file = "mods/paragliders.pw.toml"
+hash = "c323e7a690fc87db51353a7106e275d89e3947826070c0b02c3a4717361dde63"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
@@ -882,11 +887,6 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
-metafile = true
-
-[[files]]
-file = "mods/the-graveyard-fabric.pw.toml"
-hash = "dc2c6aee92eeeac4527b10dd8ecb7f3f6332f0c08c6603ca523e7e8a6a961448"
 metafile = true
 
 [[files]]
